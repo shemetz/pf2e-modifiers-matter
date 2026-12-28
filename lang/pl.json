@@ -3,32 +3,32 @@
     "Settings": {
       "enable-beginner-mode": {
         "name": "Tryb dla początkujących",
-        "hint": "Jeśli opcja jest włączona, moduł będzie podświetlał bardziej fundamentalne modyfikatory (runy mocy, kary za wielokrotne ataki), nawet jeśli występują one cały czas i zazwyczaj nie są ekscytujące."
+        "hint": "Moduł wyróżnia również podstawowe modyfikatory (np. z run mocy czy z kary za wielokrotny atak), które pojawiają się tak często, że zwykle nie zwraca się na nie uwagi."
       },
       "always-show-highlights-to-everyone": {
-        "name": "Zawsze pokazuj wszystkim najważniejsze wydarzenia",
-        "hint": "Jeśli ta opcja jest włączona, podświetlenia stanów BN, takich jak „Odsłonięty -2”, będą zawsze wyświetlane wszystkim, nawet jeśli ustawienie systemowe „Pokaż podziały rzutów” jest wyłączone. Zazwyczaj jest to pożądane, ale ujawnia graczom dodatkowe informacje."
+        "name": "Zawsze pokazuj wyróżnienia wszystkim",
+        "hint": "Wszyscy widzą wyróżnione modyfikatory wynikające ze stanów BN, np. „Odsłonięty –2”, nawet gdy w systemie wyłączono opcję „Pokaż składowe rzutów”. Zwykle jest to przydatne, ale ujawnia graczom dodatkowe informacje."
       },
       "always-show-defense-conditions": {
-        "name": "Zawsze pokazuj stany obronne",
-        "hint": "Jeśli ta opcja jest włączona, podświetlenia w obronie, takie jak „Odsłonięty -2”, będą wyświetlane stale, nawet jeśli nie mają znaczenia."
+        "name": "Zawsze pokazuj stany wpływające na obronę",
+        "hint": "Moduł zawsze wyróżnia modyfikatory obrony, np. „Odsłonięty –2”, nawet gdy nie wpływają na wynik rzutu."
       },
       "ignore-crit-fail-over-fail-on-attacks": {
-        "name": "Ignorowanie zmiany Krytycznych Porażek na Porażki przy atakach",
-        "hint": "Jeśli opcja ta jest włączona podczas ataku, moduł nie podświetli zmian, które zmieniły atak z porażki na porażkę krytyczną lub odwrotnie. Jest to przydatne, ponieważ zazwyczaj nie ma różnicy między tymi dwoma przypadkami ataków; istnieją jednak pewne wyjątki od tej reguły, takie jak Cios Kończący. (Zaleca się wyłączenie tego ustawienia, jeśli jesteś MG w takim przypadku)."
+        "name": "Pomijaj zmiany między porażką a krytyczną porażką przy ataku",
+        "hint": "Przy ataku moduł pomija modyfikatory, które zmieniają porażkę w krytyczną porażkę lub odwrotnie. Zwykle oba wyniki mają te same skutki. Wyjątkiem jest np. Pewny Cios Kończący. (Jeśli prowadzisz grę, w której takie różnice mają znaczenie, zalecamy wyłączenie tej opcji)"
       },
       "additional-ignored-labels": {
-        "name": "Dodatkowe ignorowane etykiety",
-        "hint": "Wstaw tekst oddzielony średnikami (;). Każda z tych etykiet modyfikatorów będzie ignorowana. Jeśli uważasz, że istniejący modyfikator w regułach powinien być domyślnie ignorowany, zasugeruj go na Github/Discord."
+        "name": "Dodatkowe etykiety do pominięcia",
+        "hint": "Wpisz etykiety modyfikatorów, które moduł ma pomijać. Oddziel je średnikami (;). Jeśli uważasz, że któryś z modyfikatorów opisanych w zasadach powinien być domyślnie pomijany, zgłoś to na GitHubie lub Discordzie."
       },
       "highlight-potentials-preset": {
-        "name": "Wyróżnij potencjał",
-        "hint": "Wyświetli wyróżnienie za każdym razem, gdy rzut może zostać potencjalnie ulepszony/obniżony za pomocą zdolności specjalnej. Wybierz opcję w oparciu o rodzaj modyfikatora, który możesz zastosować.",
+        "name": "Wyróżniaj możliwość zmiany wyniku",
+        "hint": "Moduł wyróżni rzut, jeśli za pomocą swojej zdolności możesz podwyższyć lub obniżyć stopień sukcesu. Wybierz opcję odpowiadającą rodzajowi modyfikatora, który możesz zastosować.",
         "choices": {
           "disabled": "Wyłączone (domyślnie)",
-          "1_status": "+1 premia do statusu (Amplikowana Wskazówka, Pchnąć Los)",
-          "2_status": "+2 premia do statusu (Amplikowana Wskazówka 6. rangi)",
-          "2_circumstance_ac": "+2 premia okolicznościowa do KP (Odpieranie Ataku Strażnika)"
+          "1_status": "Premia statusowa +1 (Wskazówki z amplifikacją, Pchnięcie Losu)",
+          "2_status": "Premia statusowa +2 (Wskazówki 6. rangi z amplifikacją)",
+          "2_circumstance_ac": "Premia okolicznościowa +2 do KP (Parada Strażnika)"
         }
       }
     },
@@ -36,7 +36,7 @@
       "CasterHas": "Rzucający zaklęcie ma:",
       "ActorHas": "Aktor ma:",
       "TargetHas": "Cel ma:",
-      "HasPotential": "(Ma potencjał!)"
+      "HasPotential": "(Można zmienić wynik!)"
     }
   }
 }
